@@ -1,0 +1,68 @@
+/*
+ * Tokens. Cool paper, ink-blue type and one highlighter yellow that marks
+ * the facts people come for: who does what and by when.
+ */
+:root {
+  --paper: #e9edf1;
+  --sheet: #fbfcfd;
+  --ink: #1c2540;
+  --graphite: #586379;
+  --rule: #d3d9e2;
+  --rule-strong: #b7c0cd;
+  --marker: #f7e35c;
+  --marker-soft: #fbf0a6;
+  --alert: #a3262c;
+  --alert-wash: #fbeceb;
+
+  --font-ui: var(--font-onest), system-ui, sans-serif;
+  --font-doc: var(--font-literata), Georgia, serif;
+
+  --radius-sheet: 14px;
+  --radius-control: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  line-height: 1.5;
+}
+
+textarea {
+  display: block;
+}
+
+::selection {
+  background: var(--marker);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
